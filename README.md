@@ -1,18 +1,19 @@
+[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![entry](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+[![reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
+
 # Pets Complain: One Line, One Laugh
 
-[![make.fun](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![Entry](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![Rank](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2/rank.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-[![Reward](https://make.fun/badge/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1/GeMseN-Test/pets-complain-20261130-v2/reward.svg)](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1)
-
-Entry for [Pets Complain: One Line, One Laugh](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1) on make.fun.
+Entry for the [Pets Complain: One Line, One Laugh](https://make.fun/bounty/u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1) bounty on make.fun.
 
 ## Overview
 
-Deterministically writes a single-line cat complaint (UTF-8, 107 characters, within the 140-character limit) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
+`main.ts` writes a deterministic single-line dog complaint (112 UTF-8 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
-## Run
+## Run Locally
 
 ```bash
-node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/pets-out node main.ts
+cat /tmp/pets-out/entry.txt
 ```
